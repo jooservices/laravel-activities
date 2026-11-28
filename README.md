@@ -22,7 +22,7 @@ Append-only MongoDB-backed activity timeline for Laravel 12 and 13 applications.
 - Retention pruning via `php artisan activities:prune` (`deleteMany`)
 - JSONL and CSV export via `php artisan activities:export`
 - Official in-memory store for consumer tests (`ACTIVITIES_STORE=array`, not production)
-- DTO-first API using `jooservices/dto` ^3
+- DTO-first API using `jooservices/dto` ^3.2 or ^4.0 (`ext-mbstring` required for v4)
 - Repository layer using `jooservices/laravel-repository` ^4
 
 ## Requirements
