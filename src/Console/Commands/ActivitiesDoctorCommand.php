@@ -176,7 +176,7 @@ final class ActivitiesDoctorCommand extends Command
     {
         $command = Artisan::all()['activities:ensure-indexes'] ?? null;
 
-        if (! $command) {
+        if ($command === null) {
             return $this->failed('indexes', 'activities:ensure-indexes command is not registered.');
         }
 
