@@ -1192,16 +1192,16 @@
         },
         {
             "name": "jooservices/laravel-repository",
-            "version": "v4.0.0",
+            "version": "v4.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jooservices/laravel-repository.git",
-                "reference": "70d7addb19585f28d570f19c42460c88dd914612"
+                "reference": "a41f3fcb0006a086944bcd108b4da9e4e56e9ea7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jooservices/laravel-repository/zipball/70d7addb19585f28d570f19c42460c88dd914612",
-                "reference": "70d7addb19585f28d570f19c42460c88dd914612",
+                "url": "https://api.github.com/repos/jooservices/laravel-repository/zipball/a41f3fcb0006a086944bcd108b4da9e4e56e9ea7",
+                "reference": "a41f3fcb0006a086944bcd108b4da9e4e56e9ea7",
                 "shasum": ""
             },
             "require": {
@@ -1211,7 +1211,7 @@
                 "illuminate/filesystem": "^12.0|^13.0",
                 "illuminate/http": "^12.0|^13.0",
                 "illuminate/support": "^12.0|^13.0",
-                "php": ">=8.5",
+                "php": "^8.5",
                 "psr/simple-cache": "^3.0"
             },
             "require-dev": {
@@ -1222,7 +1222,7 @@
                 "larastan/larastan": "^3.0",
                 "laravel/pint": "^1.18",
                 "orchestra/testbench": "^10.0|^11.0",
-                "phpmd/phpmd": "^2.15",
+                "phpmd/phpmd": "^3.0",
                 "phpstan/phpstan": "^2.0",
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
@@ -1271,7 +1271,7 @@
                 "issues": "https://github.com/jooservices/laravel-repository/issues",
                 "source": "https://github.com/jooservices/laravel-repository"
             },
-            "time": "2026-09-06T02:18:03+00:00"
+            "time": "2026-11-30T00:58:24+00:00"
         },
         {
             "name": "laravel/framework",
