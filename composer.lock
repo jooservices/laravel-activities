@@ -2187,16 +2187,16 @@
         },
         {
             "name": "mongodb/laravel-mongodb",
-            "version": "5.12.2",
+            "version": "5.13.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mongodb/laravel-mongodb.git",
-                "reference": "9432381d3ec181ecbcc034a6f845a257071d38a5"
+                "reference": "99157d9ca72007f6e4b5fa888f722b1f6bd54aa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mongodb/laravel-mongodb/zipball/9432381d3ec181ecbcc034a6f845a257071d38a5",
-                "reference": "9432381d3ec181ecbcc034a6f845a257071d38a5",
+                "url": "https://api.github.com/repos/mongodb/laravel-mongodb/zipball/99157d9ca72007f6e4b5fa888f722b1f6bd54aa7",
+                "reference": "99157d9ca72007f6e4b5fa888f722b1f6bd54aa7",
                 "shasum": ""
             },
             "require": {
@@ -2291,22 +2291,22 @@
             "support": {
                 "issues": "https://www.mongodb.com/support",
                 "security": "https://www.mongodb.com/security",
-                "source": "https://github.com/mongodb/laravel-mongodb/tree/5.12.2"
+                "source": "https://github.com/mongodb/laravel-mongodb/tree/5.13.1"
             },
-            "time": "2026-11-25T14:15:41+00:00"
+            "time": "2026-12-09T14:12:25+00:00"
         },
         {
             "name": "mongodb/mongodb",
-            "version": "2.5.1",
+            "version": "2.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mongodb/mongo-php-library.git",
-                "reference": "f5fdaaf13c0f8f9b3e59ba52a47d430533858843"
+                "reference": "a5d06521aedbb8d5744ed17c83cbdcb1b195607b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mongodb/mongo-php-library/zipball/f5fdaaf13c0f8f9b3e59ba52a47d430533858843",
-                "reference": "f5fdaaf13c0f8f9b3e59ba52a47d430533858843",
+                "url": "https://api.github.com/repos/mongodb/mongo-php-library/zipball/a5d06521aedbb8d5744ed17c83cbdcb1b195607b",
+                "reference": "a5d06521aedbb8d5744ed17c83cbdcb1b195607b",
                 "shasum": ""
             },
             "require": {
@@ -2370,9 +2370,9 @@
             ],
             "support": {
                 "issues": "https://github.com/mongodb/mongo-php-library/issues",
-                "source": "https://github.com/mongodb/mongo-php-library/tree/2.5.1"
+                "source": "https://github.com/mongodb/mongo-php-library/tree/2.5.2"
             },
-            "time": "2026-11-05T23:29:27+00:00"
+            "time": "2026-12-01T09:03:06+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -4385,16 +4385,16 @@
         },
         {
             "name": "symfony/mime",
-            "version": "v8.1.14",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mime.git",
-                "reference": "ac166eaaf3c2f50445af66cfed7ca46f9edd1d8b"
+                "reference": "aac301a6dec12979b3165fa7586059c6e664d2a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mime/zipball/ac166eaaf3c2f50445af66cfed7ca46f9edd1d8b",
-                "reference": "ac166eaaf3c2f50445af66cfed7ca46f9edd1d8b",
+                "url": "https://api.github.com/repos/symfony/mime/zipball/aac301a6dec12979b3165fa7586059c6e664d2a0",
+                "reference": "aac301a6dec12979b3165fa7586059c6e664d2a0",
                 "shasum": ""
             },
             "require": {
@@ -4405,17 +4405,24 @@
             "conflict": {
                 "egulias/email-validator": "~3.0.0",
                 "phpdocumentor/reflection-docblock": "<5.2|>=7",
-                "phpdocumentor/type-resolver": "<1.5.1"
+                "phpdocumentor/type-resolver": "<1.5.1",
+                "symfony/dependency-injection": "<8.1"
             },
             "require-dev": {
                 "egulias/email-validator": "^2.1.10|^3.1|^4",
                 "league/html-to-markdown": "^5.0",
                 "phpdocumentor/reflection-docblock": "^5.2|^6.0",
-                "symfony/dependency-injection": "^7.4|^8.0",
+                "symfony/clock": "^7.4|^8.0",
+                "symfony/config": "^7.4|^8.0",
+                "symfony/dependency-injection": "^8.1",
+                "symfony/filesystem": "^7.4|^8.0",
                 "symfony/process": "^7.4|^8.0",
                 "symfony/property-access": "^7.4|^8.0",
                 "symfony/property-info": "^7.4|^8.0",
                 "symfony/serializer": "^7.4.17|^8.1.5"
+            },
+            "suggest": {
+                "symfony/process": "For PGP/MIME signing and encryption support"
             },
             "type": "library",
             "autoload": {
@@ -4447,7 +4454,7 @@
                 "mime-type"
             ],
             "support": {
-                "source": "https://github.com/symfony/mime/tree/v8.1.14"
+                "source": "https://github.com/symfony/mime/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -4467,7 +4474,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T11:03:41+00:00"
+            "time": "2026-12-10T11:05:09+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
