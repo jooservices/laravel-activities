@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Support `jooservices/dto` v4 alongside v3; the local PHP image installs `ext-mbstring` for v4.
+- Update the lockfile from `jooservices/dto` v3.2.0 to v4.0.0; Composer audit reports no advisories.
+
 ## [4.0.0] - 2026-09-06
 
 ### Added
