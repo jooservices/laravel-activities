@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 ### Security
 
 - Update the development lockfile to clear 32 Composer security advisories in `egulias/email-validator`, `guzzlehttp/guzzle`, `league/commonmark`, `nesbot/carbon`, `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel`, `symfony/mailer`, `symfony/mime`, `symfony/routing`. Package constraints are unchanged.
+- Update the commit message checker's npm lockfile to clear security advisories in `es-toolkit`, `fast-uri` and `semver`.
 
 ### Changed
 
